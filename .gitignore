@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# IDEs
+.vscode/
+.idea/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Generated reports and local artifacts
+technical_debt_report.json
+analysis_results*.json
+reports/
+*.log
+
+# Notebooks' transient state
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
